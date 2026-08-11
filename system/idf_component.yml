@@ -1,0 +1,5 @@
+## system 组件依赖
+## 备注: ILI9341 驱动不是 ESP-IDF 内置组件，需通过 managed_components 从 ESP Registry 下载
+##       参考项目 lcd_touch-master 同样使用此依赖
+dependencies:
+  espressif/esp_lcd_ili9341: "^2.0.0"

@@ -1,0 +1,7 @@
+# 备注: 自定义分区表（ESP32-S3 16MB Flash）
+# 结构: nvs(24KB) + phy_init(4KB) + factory(9MB) + 剩余空间预留
+# factory 9MB 足够容纳当前 8.8MB 固件（67 帧动画 + 2 张大图）
+# Name,   Type, SubType, Offset,  Size,    Flags
+nvs,      data, nvs,     ,        0x6000,
+phy_init, data, phy,     ,        0x1000,
+factory,  app,  factory, ,        9M,

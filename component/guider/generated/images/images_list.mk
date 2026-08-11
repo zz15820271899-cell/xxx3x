@@ -1,0 +1,1 @@
+GEN_CSRCS += _111_alpha_240x280.c

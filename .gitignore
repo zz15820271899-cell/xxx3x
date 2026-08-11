@@ -1,0 +1,55 @@
+# ESP-IDF 构建产物
+build/
+sdkconfig.old
+sdkconfig.defaults
+
+# managed_components（idf_component.yml 自动下载的依赖，不入库）
+managed_components/
+
+# dependencies.lock（可选，按需保留）
+dependencies.lock
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# IDE 临时文件
+*.swp
+*.swo
+*~
+
+# 编译器/链接器输出
+*.o
+*.obj
+*.elf
+*.bin
+*.map
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# LVGL 第三方库非必要目录（只保留 component/lvgl/src 核心源码 + lv_conf.h）
+component/lvgl/.github/
+component/lvgl/.codecov.yml
+component/lvgl/.editorconfig
+component/lvgl/.pre-commit-config.yaml
+component/lvgl/demos/
+component/lvgl/docs/
+component/lvgl/env_support/
+component/lvgl/examples/
+component/lvgl/scripts/
+component/lvgl/tests/
+component/lvgl/SConscript
+component/lvgl/library.json
+component/lvgl/library.properties
+component/lvgl/lvgl.pc.in
+component/lvgl/README*.md
+component/lvgl/LICENCE.txt
